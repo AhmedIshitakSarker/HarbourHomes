@@ -1,0 +1,113 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/outline"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/Section"
+                android:layout_marginTop="0dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/privacy_heading"
+                android:textSize="18sp" />
+
+            <TextView
+                style="@style/Body"
+                android:layout_marginBottom="10dp"
+                android:text="@string/privacy_short"
+                android:textSize="14sp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/privacy_notice"
+                style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:minHeight="44dp"
+                android:text="@string/read_privacy"
+                android:textAllCaps="false" />
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/consent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingVertical="4dp"
+                android:saveEnabled="false"
+                android:text="@string/consent_label" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/outline"
+        app:strokeWidth="1dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                style="@style/Section"
+                android:layout_marginTop="0dp"
+                android:text="@string/optional_purposes" />
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/research"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingVertical="4dp"
+                android:saveEnabled="false"
+                android:text="@string/research_label" />
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/partners"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingVertical="4dp"
+                android:saveEnabled="false"
+                android:text="@string/partners_label" />
+
+            <com.google.android.material.checkbox.MaterialCheckBox
+                android:id="@+id/marketing"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:paddingVertical="4dp"
+                android:saveEnabled="false"
+                android:text="@string/marketing_label" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/privacy_edit_note"
+        style="@style/Body"
+        android:layout_marginTop="12dp"
+        android:text="@string/privacy_changed"
+        android:textColor="@color/error"
+        android:visibility="gone" />
+</LinearLayout>

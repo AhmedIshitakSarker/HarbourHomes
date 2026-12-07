@@ -1,0 +1,65 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:cardCornerRadius="20dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/outline"
+        app:strokeWidth="1dp">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:contentDescription="@string/vision_description"
+            android:scaleType="centerCrop"
+            android:src="@drawable/scene_neighbourhood" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        style="@style/Body"
+        android:layout_marginBottom="20dp"
+        android:text="@string/vision_caption" />
+
+    <RadioGroup
+        android:id="@+id/category_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/category_buy"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/panel"
+            android:paddingHorizontal="16dp"
+            android:text="@string/buy"
+            android:textSize="20sp" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/category_sell"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/panel"
+            android:paddingHorizontal="16dp"
+            android:text="@string/sell"
+            android:textSize="20sp" />
+
+        <com.google.android.material.radiobutton.MaterialRadioButton
+            android:id="@+id/category_rent"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:layout_marginBottom="8dp"
+            android:background="@drawable/panel"
+            android:paddingHorizontal="16dp"
+            android:text="@string/rent"
+            android:textSize="20sp" />
+    </RadioGroup>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary">#8BD4C8</color>
+    <color name="on_primary">#083C36</color>
+    <color name="background">#101C1A</color>
+    <color name="surface">#192B27</color>
+    <color name="ink">#E4F1EA</color>
+    <color name="muted">#B4C9C1</color>
+    <color name="soft">#243E36</color>
+    <color name="outline">#89A79A</color>
+    <color name="error">#FFB4AB</color>
+</resources>

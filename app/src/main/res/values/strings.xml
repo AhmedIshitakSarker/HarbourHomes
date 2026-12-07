@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">Harbour Homes</string>
+    <string name="back">Back</string>
+    <string name="next">Continue</string>
+    <string name="start">Start</string>
+    <string name="save_changes">Save changes</string>
+    <string name="cancel">Cancel</string>
+    <string name="email">Email Harbour Homes</string>
+    <string name="step">STEP %1$d OF 7</string>
+
+    <string name="start_title">Find a place to call yours.</string>
+    <string name="start_subtitle">Buy, sell or rent across New South Wales.</string>
+    <string name="profile_title">Customer profile</string>
+    <string name="profile_subtitle">Enter your contact and registration details.</string>
+    <string name="dob_title">Date of birth</string>
+    <string name="dob_subtitle">Select your date of birth to verify your age.</string>
+    <string name="category_title">What’s your next move?</string>
+    <string name="category_subtitle">Choose whether you want to buy, sell or rent.</string>
+    <string name="criteria_title">Property criteria</string>
+    <string name="criteria_subtitle">Choose your preferred property type, location, budget and size.</string>
+    <string name="listings_title">Matching properties</string>
+    <string name="listings_subtitle">Properties filtered by your selected category and criteria.</string>
+    <string name="summary_title">Summary &amp; review</string>
+    <string name="summary_subtitle">Review your details, selected property and privacy preferences.</string>
+
+    <string name="privacy_heading">Privacy Statement &amp; Consent</string>
+    <string name="privacy_short">We collect your profile and search preferences under GDPR and the APPs. Data may be used for research, partner services, advertising, and reporting to AUSTRAC, Service NSW and NSW Fair Trading.</string>
+    <string name="privacy_detail">Harbour Homes handles your personal information in line with the General Data Protection Regulation (GDPR) and the Australian Privacy Principles (APPs).\n\n1. Purpose of Collection: Your contact details, date of birth, and property preferences are used to personalise property recommendations and prepare your enquiry summary.\n\n2. Data Sharing &amp; Reporting: Data may be used for internal research, shared with trusted partner services, used for promotional communications, or disclosed where required by law to government agencies including AUSTRAC, Service NSW and NSW Fair Trading.\n\n3. Security &amp; User Rights: Your session details are encrypted in memory while using the app and are never backed up externally. You have the right to view, edit, or delete all entered data at any time using Summary or the Delete my data option.</string>
+    <string name="read_privacy">Read full privacy policy</string>
+    <string name="consent_label">I have read and agree to the Privacy Statement and consent to the collection and use of my details.</string>
+    <string name="research_label">Allow data use for property research</string>
+    <string name="partners_label">Allow sharing with trusted partner services</string>
+    <string name="marketing_label">Allow promotional and advertising updates</string>
+    <string name="optional_purposes">Optional sharing preferences</string>
+    <string name="privacy_changed">Unchecking consent withdraws permission and deletes your session when saved.</string>
+
+    <string name="name_label">Customer name *</string>
+    <string name="phone_label">Phone number *</string>
+    <string name="email_label">Email address *</string>
+    <string name="address_label">Address</string>
+    <string name="licence_label">Licence number</string>
+    <string name="state_label">State of registration *</string>
+    <string name="required_note">* Required fields</string>
+
+    <string name="pick_date">Select date of birth</string>
+    <string name="dob_value">Date of birth: %1$s</string>
+    <plurals name="age_value"><item quantity="one">Age: %1$d year</item><item quantity="other">Age: %1$d years</item></plurals>
+    <string name="registration_value">Registration date: %1$s</string>
+
+    <string name="buy">Buy</string>
+    <string name="sell">Sell</string>
+    <string name="rent">Rent</string>
+    <string name="vision_description">Illustration of a green neighbourhood with welcoming homes and trees</string>
+    <string name="vision_caption">A vision for the future: welcoming homes, connected neighbourhoods.</string>
+
+    <string name="property_type">Property type</string>
+    <string name="suburb">Suburb</string>
+    <string name="bedrooms">Bedrooms</string>
+    <string name="min_price">Min price (AUD)</string>
+    <string name="max_price">Max price (AUD)</string>
+    <string name="min_year">From year</string>
+    <string name="max_year">To year</string>
+    <string name="min_area">Min area (m²)</string>
+    <string name="max_area">Max area (m²)</string>
+    <string name="notes">Other important details</string>
+    <string name="budget_buy">Purchase budget (AUD)</string>
+    <string name="budget_rent">Weekly rent budget (AUD / week)</string>
+    <string name="budget_sell">Comparable price range (AUD)</string>
+    <string name="year_built_label">Year built</string>
+    <string name="area_label">Dimensions / area (m²)</string>
+    <string name="clear_filters">Reset filters</string>
+
+    <string name="empty_title">No matching properties found.</string>
+    <string name="empty_body">Adjust your budget, suburb or property filters to view more listings.</string>
+    <string name="change_filters">Change criteria</string>
+    <plurals name="results_count"><item quantity="one">%1$d matching property</item><item quantity="other">%1$d matching properties</item></plurals>
+    <string name="select_property">Select property</string>
+    <string name="selected_property">Selected</string>
+    <string name="choose_property">Please select a property before continuing.</string>
+    <string name="chart_heading">Matches by property type</string>
+    <string name="review">Review summary</string>
+
+    <string name="profile_section">Customer profile</string>
+    <string name="dates_section">Dates</string>
+    <string name="category_section">Category</string>
+    <string name="criteria_section">Search criteria</string>
+    <string name="property_section">Selected property</string>
+    <string name="privacy_section">Privacy &amp; consent</string>
+    <string name="edit_profile">Edit profile</string>
+    <string name="edit_dates">Edit date of birth</string>
+    <string name="edit_category">Edit category</string>
+    <string name="edit_criteria">Edit criteria</string>
+    <string name="edit_property">Change property</string>
+    <string name="edit_privacy">Edit consent</string>
+
+    <string name="resources_heading">Government &amp; Regulatory Services</string>
+    <string name="nsw">NSW Government</string>
+    <string name="austrac">AUSTRAC</string>
+    <string name="ses">NSW State Emergency Service</string>
+    <string name="service_nsw">Service NSW</string>
+    <string name="fair_trading">NSW Fair Trading</string>
+
+    <string name="delete_data">Delete my data</string>
+    <string name="delete_title">Delete all session data?</string>
+    <string name="delete_message">This permanently clears your profile, search criteria and selected property.</string>
+    <string name="delete_confirm">Delete everything</string>
+    <string name="deleted">Your data has been deleted.</string>
+    <string name="finish_label">Confirm &amp; Finish</string>
+    <string name="finish_message">Your property summary has been confirmed.</string>
+    <string name="saved">Changes saved.</string>
+    <string name="validation_message">Please check the highlighted fields.</string>
+    <string name="no_handler">No app is available to open this link.</string>
+    <string name="consent_required">Please agree to the Privacy Statement to continue.</string>
+    <string name="date_required">Please select a date of birth.</string>
+    <string name="session_expired">Your session expired. Please start again.</string>
+    <string name="not_provided">Not provided</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="not_selected">No property selected</string>
+    <string name="email_subject">Harbour Homes Property Enquiry</string>
+    <string name="close">Close</string>
+    <string name="chart_label">%1$s: %2$d</string>
+    <string name="empty_results">%1$s\n\n%2$s</string>
+    <string name="property_location">%1$s, %2$s</string>
+</resources>
