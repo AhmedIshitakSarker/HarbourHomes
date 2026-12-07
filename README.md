@@ -177,7 +177,7 @@ Split-screen (code + running app), **time and date visible**.
 
 - Tool: Git (_GitHub / local_)
 - Commit after each completed screen with a clear message, e.g. `Add profile validation`
-- Repository link: _add link_
+- Repository link: https://github.com/AhmedIshitakSarker/HarbourHomes
 
 ---
 
